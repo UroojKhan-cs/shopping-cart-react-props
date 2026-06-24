@@ -1,0 +1,267 @@
+/* ==================== ANIMATIONS ==================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ==================== GLOBAL ENHANCEMENTS ==================== */
+
+::selection {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+}
+
+/* ==================== CARD ENHANCEMENTS ==================== */
+
+/* Generic card styling */
+[class*="border"][class*="p-4"][class*="rounded"],
+[class*="border"][class*="rounded"],
+.card {
+  border: 1px solid rgba(59, 130, 246, 0.1) !important;
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(10px);
+  border-radius: 12px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  animation: slideUp 0.5s ease-out;
+}
+
+[class*="border"][class*="p-4"][class*="rounded"]:hover,
+[class*="border"][class*="rounded"]:hover,
+.card:hover {
+  border-color: rgba(59, 130, 246, 0.3) !important;
+  box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15) !important;
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* ==================== BUTTON ENHANCEMENTS ==================== */
+
+[class*="bg-blue-500"],
+[class*="bg-red-500"],
+[class*="bg-green-500"],
+button {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+[class*="bg-blue-500"],
+[class*="bg-green-500"] {
+  background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+  color: white;
+}
+
+[class*="bg-red-500"] {
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+  color: white;
+}
+
+[class*="bg-blue-500"]:hover,
+[class*="bg-green-500"]:hover {
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4) !important;
+  transform: translateY(-2px) !important;
+}
+
+[class*="bg-red-500"]:hover {
+  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4) !important;
+  transform: translateY(-2px) !important;
+}
+
+button:active {
+  transform: scale(0.98) !important;
+}
+
+/* ==================== HEADER ENHANCEMENTS ==================== */
+
+header {
+  animation: slideDown 0.5s ease-out;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-bottom: 1px solid rgba(51, 65, 85, 0.2);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+}
+
+/* ==================== FOOTER ENHANCEMENTS ==================== */
+
+footer {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+  border-top: 1px solid rgba(100, 116, 139, 0.2);
+  margin-top: auto;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* ==================== INPUT & TEXT ENHANCEMENTS ==================== */
+
+input, textarea, select {
+  border-radius: 8px !important;
+  border: 2px solid rgba(100, 116, 139, 0.2) !important;
+  padding: 10px 14px !important;
+  font-family: 'Sora', 'Inter', sans-serif !important;
+  transition: all 0.3s ease !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* ==================== BACK LINK STYLING ==================== */
+
+[class*="text-blue-500"] {
+  color: #3b82f6 !important;
+  text-decoration: none !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+[class*="text-blue-500"]:hover {
+  color: #2563eb !important;
+  transform: translateX(-3px);
+}
+
+/* ==================== QUANTITY CONTROLS ==================== */
+
+[class*="px-2"][class*="bg-gray-200"] {
+  border-radius: 6px !important;
+  background: linear-gradient(135deg, #e2e8f0, #cbd5e1) !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease !important;
+  border: 1px solid rgba(100, 116, 139, 0.2) !important;
+}
+
+[class*="px-2"][class*="bg-gray-200"]:hover {
+  background: linear-gradient(135deg, #cbd5e1, #94a3b8) !important;
+  box-shadow: 0 4px 12px rgba(100, 116, 139, 0.2) !important;
+  transform: translateY(-1px);
+}
+
+/* ==================== TEXT STYLING ==================== */
+
+h1 {
+  background: linear-gradient(135deg, #0f172a, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  font-size: 2.25rem;
+}
+
+h2 {
+  color: #1e293b;
+  font-weight: 700;
+}
+
+h3 {
+  color: #334155;
+  font-weight: 600;
+}
+
+p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* ==================== RESPONSIVE ADJUSTMENTS ==================== */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.875rem;
+  }
+
+  [class*="border"][class*="p-4"][class*="rounded"]:hover {
+    transform: translateY(-3px);
+  }
+}
+
+/* ==================== GRID ANIMATIONS ==================== */
+
+[class*="grid"] > * {
+  animation: scaleIn 0.5s ease-out;
+  animation-fill-mode: both;
+}
+
+[class*="grid"] > *:nth-child(1) { animation-delay: 0.05s; }
+[class*="grid"] > *:nth-child(2) { animation-delay: 0.1s; }
+[class*="grid"] > *:nth-child(3) { animation-delay: 0.15s; }
+[class*="grid"] > *:nth-child(4) { animation-delay: 0.2s; }
+[class*="grid"] > *:nth-child(5) { animation-delay: 0.25s; }
+[class*="grid"] > *:nth-child(6) { animation-delay: 0.3s; }
+
+/* ==================== REMOVE BUTTON STYLING ==================== */
+
+[class*="text-red-500"] {
+  color: #ef4444 !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  cursor: pointer;
+}
+
+[class*="text-red-500"]:hover {
+  color: #dc2626 !important;
+  text-decoration: underline;
+}
